@@ -1,7 +1,7 @@
 name: "Feature"
 description: "A confirmed feature on the roadmap that will be added"
 body:
-   type: input
+  - type: input
     id: suggestion
     attributes:
       label: "Suggestion ID"
