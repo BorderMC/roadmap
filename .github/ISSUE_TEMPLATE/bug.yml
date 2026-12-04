@@ -1,0 +1,38 @@
+name: "Bug Report"
+description: "Create a bug report to help us improve."
+title: "🐛 "
+type: "Bug"
+body:
+  - type: dropdown
+    attributes:
+      label: Type of bug
+      description: "What type of bug you encountered."
+      options:
+        - Gameplay
+        - Connection
+        - Visual
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: "Description"
+      description: "A clear description of what the bug is."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "To Reproduce"
+      description: "Step-by-step instructions to reproduce the issue."
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected Behavior"
+      description: "What you expected to happen."
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "Screenshots"
+      description: "If applicable, add screenshots to help explain your problem."
